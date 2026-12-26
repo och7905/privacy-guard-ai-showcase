@@ -216,3 +216,11 @@ privacy-guard-ai/
 ├── outputs/                   # [Git 제외] masked/, ai_replaced/
 └── local_vault/               # [Git 제외] models/(ONNX), 임시 작업 폴더(자동 정리)
 ```
+
+---
+
+## 라이선스
+
+Copyright © 2026 오창현 (och7905). **All Rights Reserved.**
+
+본 저장소의 문서, 이미지, 스크린샷 및 소개 자료는 저작권자의 사전 서면 허가 없이 무단 복제·수정·재배포·상업적 이용을 금합니다. 자세한 내용은 [LICENSE](LICENSE) 파일을 참고하세요.
